@@ -1,7 +1,7 @@
 #Ex 03 - CRUD Web Application Development Using Django
 ## DATE : 11-11-2026
 ## REF NO : 26013221
-##AIM
+## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
 
