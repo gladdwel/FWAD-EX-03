@@ -1,4 +1,4 @@
-#Ex 03 - CRUD Web Application Development Using Django
+# Ex 03 - CRUD Web Application Development Using Django
 ## DATE : 11-11-2026
 ## REF NO : 26013221
 ## AIM
